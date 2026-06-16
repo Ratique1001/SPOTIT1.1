@@ -13,6 +13,26 @@ const config = ({ config: baseConfig }: ConfigContext): ExpoConfig => ({
     backgroundColor: "#FFFC00"
   },
   assetBundlePatterns: ["**/*"],
+  plugins: [
+    "expo-router",
+    [
+      "expo-camera",
+      {
+        cameraPermission:
+          "Spotit uses the camera to instantly identify products and find where to buy them."
+      }
+    ],
+    [
+      "expo-image-picker",
+      {
+        photosPermission:
+          "Spotit uses your photo library to analyze saved product photos."
+      }
+    ]
+  ],
+  experiments: {
+    typedRoutes: true
+  },
   ios: {
     supportsTablet: false,
     bundleIdentifier: "com.spotit.app"
