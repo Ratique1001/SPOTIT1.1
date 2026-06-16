@@ -1,0 +1,7 @@
+project_id = "spotit"
+
+[api]
+enabled = true
+
+[functions]
+enabled = true
